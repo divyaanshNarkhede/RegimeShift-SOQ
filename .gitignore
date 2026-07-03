@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.remember/
+
+# course-provided materials (not ours to redistribute)
+Advanced Project Statement.pdf
+Project Guide Final.ipynb
+Project Video Resources.pdf
+README.txt
